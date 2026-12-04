@@ -35,27 +35,29 @@ All strings consist only of lowercase letters. */
 public class ItemsMatchingARule {
 
     public static void main(String[] args) {
-String[][] arr={{"phone","blue","pixel"},{"computer","silver","lenovo"},{"phone","gold","iphone"}};
-String  ruleKey = "color"; // rulekey can be of type color or name so we will find index to itrate acc. to this.
-String ruleValue = "silver";
-int index =0;
-int count =0;
+        String[][] arr = { { "phone", "blue", "pixel" }, { "computer", "silver", "lenovo" },
+                { "phone", "gold", "iphone" } };
+        String ruleKey = "color"; // rulekey can be of type color or name so we will find index to itrate acc. to
+                                  // this.
+        String ruleValue = "silver";
+        int index = 0;
+        int count = 0;
 
-if(ruleKey =="color"){
-index=1;
-}
-if(ruleKey =="type"){
-index=0;
-}
-if(ruleKey =="name"){
-index=2;
-}
+        if (ruleKey == "color") {
+            index = 1;
+        }
+        if (ruleKey == "type") {
+            index = 0;
+        }
+        if (ruleKey == "name") {
+            index = 2;
+        }
 
-for(int i =0; i<arr.length;i++){
-    if(arr[i][index]==ruleValue){
-        count++;
-    }
-}
-System.out.println(count);
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i][index] == ruleValue) {
+                count++;
+            }
+        }
+        System.out.println(count);
     }
 }

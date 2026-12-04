@@ -35,14 +35,14 @@ The elements in nums are distinct. */
 public class ArrayFromPermutations {
 
     public static void main(String[] args) {
-        int[] arr ={5,0,1,2,3,4};
-        int[] res= new int[arr.length];
-        for(int i=0; i <arr.length;i++){
-            res[i]=arr[arr[i]];
+        int[] arr = { 5, 0, 1, 2, 3, 4 };
+        int[] res = new int[arr.length];
+        for (int i = 0; i < arr.length; i++) {
+            res[i] = arr[arr[i]];
 
         }
 
-        for (int i = 0; i <= res.length-1; i++) {
+        for (int i = 0; i <= res.length - 1; i++) {
             System.out.println(res[i]);
         }
     }

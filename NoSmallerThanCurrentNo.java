@@ -37,20 +37,20 @@ Constraints:
 public class NoSmallerThanCurrentNo {
 
     public static void main(String[] args) {
-        int[] arr= {6,5,4,8};
+        int[] arr = { 6, 5, 4, 8 };
         int[] res = new int[arr.length];
 
-        for(int i =0; i<arr.length;i++){
-            int count=0;
-            for(int j =0; j<arr.length;j++){
-                if(arr[i]>arr[j]){
+        for (int i = 0; i < arr.length; i++) {
+            int count = 0;
+            for (int j = 0; j < arr.length; j++) {
+                if (arr[i] > arr[j]) {
                     count++;
                 }
             }
-            res[i]=count;
+            res[i] = count;
         }
-       for (int i = 0; i < res.length; i++) {
-        System.out.println(res[i]);
-       }
+        for (int i = 0; i < res.length; i++) {
+            System.out.println(res[i]);
+        }
     }
 }

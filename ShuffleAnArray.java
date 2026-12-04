@@ -34,12 +34,12 @@ nums.length == 2n
 public class ShuffleAnArray {
 
     public static void main(String[] args) {
-int[] arr={1,2,3,4,4,3,2,1};
-int[] res=new int[arr.length];
-        int n = 3+1;
+        int[] arr = { 1, 2, 3, 4, 4, 3, 2, 1 };
+        int[] res = new int[arr.length];
+        int n = 3 + 1;
         for (int i = 0; i < n; i++) {
-            res[2*i]=arr[i];
-            res[2*i+1]=arr[n+i];
+            res[2 * i] = arr[i];
+            res[2 * i + 1] = arr[n + i];
         }
 
         for (int index = 0; index < res.length; index++) {

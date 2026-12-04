@@ -51,17 +51,16 @@ nums.length == index.length
 public class TargetArrayInGivenOrder {
 
     public static void main(String[] args) {
-        
 
-        int[] arr = {1,2,3,4,0};
-        int[] index ={0,1,2,3,0};
+        int[] arr = { 1, 2, 3, 4, 0 };
+        int[] index = { 0, 1, 2, 3, 0 };
         int[] res = new int[arr.length];
 
         for (int i = 0; i < arr.length; i++) {
-            for(int j=i; j>index[i];j--){
-res[j]=res[j-1];
+            for (int j = i; j > index[i]; j--) {
+                res[j] = res[j - 1];
             }
-res[index[i]]=arr[i];
+            res[index[i]] = arr[i];
         }
 
         for (int i = 0; i < res.length; i++) {

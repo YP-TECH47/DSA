@@ -33,17 +33,17 @@ Constraints:
 public class RunningSumArray {
 
     public static void main(String[] args) {
-        int[] arr= {1,1,1,1,1};
-        int[] res=new int[arr.length];
-        int sum =0;
+        int[] arr = { 1, 1, 1, 1, 1 };
+        int[] res = new int[arr.length];
+        int sum = 0;
         for (int i = 0; i < arr.length; i++) {
-          
-                sum+=arr[i];
-                res[i]=sum;
-          
+
+            sum += arr[i];
+            res[i] = sum;
+
         }
-    for (int i = 0; i < res.length; i++) {
-        System.out.println(res[i]);
-    }
+        for (int i = 0; i < res.length; i++) {
+            System.out.println(res[i]);
+        }
     }
 }
