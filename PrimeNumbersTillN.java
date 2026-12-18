@@ -14,8 +14,9 @@ class PrimeNumbersTillN {
             }
             if (isPrime) {
                 cnt++;
-                System.out.println(i);
+                
             }
         }
+        System.out.println(cnt);
     }
 }
